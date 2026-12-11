@@ -1,0 +1,42 @@
+specialty_slug,specialty,specialty_zh,journal_count,apc_count,no_apc_count,unknown_apc_count,jikeyan_zh_url,jikeyan_global_en_url
+medicine,Medicine,医学,2529,1016,756,757,https://jikeyan.cn/journals/subject/medicine/,https://global.jikeyan.cn/en/journals/subject/medicine/
+genetics,Genetics,遗传学,1216,709,20,487,https://jikeyan.cn/journals/subject/genetics/,https://global.jikeyan.cn/en/journals/subject/genetics/
+public-health,Public Health,公共卫生,1138,376,92,670,https://jikeyan.cn/journals/subject/public-health/,https://global.jikeyan.cn/en/journals/subject/public-health/
+microbiology,Microbiology,微生物学,791,440,34,317,https://jikeyan.cn/journals/subject/microbiology/,https://global.jikeyan.cn/en/journals/subject/microbiology/
+surgery,Surgery,外科学,751,346,106,299,https://jikeyan.cn/journals/subject/surgery/,https://global.jikeyan.cn/en/journals/subject/surgery/
+pharmacology,Pharmacology,药理学,666,334,74,258,https://jikeyan.cn/journals/subject/pharmacology/,https://global.jikeyan.cn/en/journals/subject/pharmacology/
+nursing,Nursing,护理学,650,235,114,301,https://jikeyan.cn/journals/subject/nursing/,https://global.jikeyan.cn/en/journals/subject/nursing/
+biomedical-research,Biomedical Research,生物医学研究,615,310,15,290,https://jikeyan.cn/journals/subject/biomedical-research/,https://global.jikeyan.cn/en/journals/subject/biomedical-research/
+oncology,Oncology,肿瘤学,598,369,50,179,https://jikeyan.cn/journals/subject/oncology/,https://global.jikeyan.cn/en/journals/subject/oncology/
+pediatrics,Pediatrics,儿科学,555,156,72,327,https://jikeyan.cn/journals/subject/pediatrics/,https://global.jikeyan.cn/en/journals/subject/pediatrics/
+neurology,Neurology,神经病学,537,267,36,234,https://jikeyan.cn/journals/subject/neurology/,https://global.jikeyan.cn/en/journals/subject/neurology/
+infectious-diseases,Infectious Diseases,传染病学,483,198,13,272,https://jikeyan.cn/journals/subject/infectious-diseases/,https://global.jikeyan.cn/en/journals/subject/infectious-diseases/
+dentistry,Dentistry,口腔医学,411,138,96,177,https://jikeyan.cn/journals/subject/dentistry/,https://global.jikeyan.cn/en/journals/subject/dentistry/
+psychiatry,Psychiatry,精神病学,371,218,76,77,https://jikeyan.cn/journals/subject/psychiatry/,https://global.jikeyan.cn/en/journals/subject/psychiatry/
+clinical-medicine,Clinical Medicine,临床医学,357,79,0,278,https://jikeyan.cn/journals/subject/clinical-medicine/,https://global.jikeyan.cn/en/journals/subject/clinical-medicine/
+orthopedics,Orthopedics,骨科学,331,127,18,186,https://jikeyan.cn/journals/subject/orthopedics/,https://global.jikeyan.cn/en/journals/subject/orthopedics/
+endocrinology,Endocrinology,内分泌学,316,121,1,194,https://jikeyan.cn/journals/subject/endocrinology/,https://global.jikeyan.cn/en/journals/subject/endocrinology/
+rehabilitation,Rehabilitation,康复医学,306,77,5,224,https://jikeyan.cn/journals/subject/rehabilitation/,https://global.jikeyan.cn/en/journals/subject/rehabilitation/
+epidemiology,Epidemiology,流行病学,274,109,0,165,https://jikeyan.cn/journals/subject/epidemiology/,https://global.jikeyan.cn/en/journals/subject/epidemiology/
+medical-informatics,Medical Informatics,医学信息学,269,124,4,141,https://jikeyan.cn/journals/subject/medical-informatics/,https://global.jikeyan.cn/en/journals/subject/medical-informatics/
+cardiology,Cardiology,心脏病学,259,124,17,118,https://jikeyan.cn/journals/subject/cardiology/,https://global.jikeyan.cn/en/journals/subject/cardiology/
+physiology,Physiology,生理学,254,119,11,124,https://jikeyan.cn/journals/subject/physiology/,https://global.jikeyan.cn/en/journals/subject/physiology/
+radiology,Radiology,放射学,242,135,39,68,https://jikeyan.cn/journals/subject/radiology/,https://global.jikeyan.cn/en/journals/subject/radiology/
+pulmonology,Pulmonology,呼吸病学,235,100,3,132,https://jikeyan.cn/journals/subject/pulmonology/,https://global.jikeyan.cn/en/journals/subject/pulmonology/
+obstetrics-gynecology,Obstetrics and Gynecology,妇产科学,188,51,10,127,https://jikeyan.cn/journals/subject/obstetrics-gynecology/,https://global.jikeyan.cn/en/journals/subject/obstetrics-gynecology/
+critical-care,Critical Care,重症医学,179,82,51,46,https://jikeyan.cn/journals/subject/critical-care/,https://global.jikeyan.cn/en/journals/subject/critical-care/
+gastroenterology,Gastroenterology,胃肠病学,173,79,9,85,https://jikeyan.cn/journals/subject/gastroenterology/,https://global.jikeyan.cn/en/journals/subject/gastroenterology/
+anesthesiology,Anesthesiology,麻醉学,169,42,27,100,https://jikeyan.cn/journals/subject/anesthesiology/,https://global.jikeyan.cn/en/journals/subject/anesthesiology/
+pathology,Pathology,病理学,143,51,9,83,https://jikeyan.cn/journals/subject/pathology/,https://global.jikeyan.cn/en/journals/subject/pathology/
+internal-medicine,Internal Medicine,内科学,142,56,53,33,https://jikeyan.cn/journals/subject/internal-medicine/,https://global.jikeyan.cn/en/journals/subject/internal-medicine/
+urology,Urology,泌尿科学,133,71,7,55,https://jikeyan.cn/journals/subject/urology/,https://global.jikeyan.cn/en/journals/subject/urology/
+nutrition,Nutrition,营养学,131,81,50,0,https://jikeyan.cn/journals/subject/nutrition/,https://global.jikeyan.cn/en/journals/subject/nutrition/
+ophthalmology,Ophthalmology,眼科学,105,56,33,16,https://jikeyan.cn/journals/subject/ophthalmology/,https://global.jikeyan.cn/en/journals/subject/ophthalmology/
+dermatology,Dermatology,皮肤病学,103,43,26,34,https://jikeyan.cn/journals/subject/dermatology/,https://global.jikeyan.cn/en/journals/subject/dermatology/
+otolaryngology,Otolaryngology,耳鼻咽喉科学,97,37,3,57,https://jikeyan.cn/journals/subject/otolaryngology/,https://global.jikeyan.cn/en/journals/subject/otolaryngology/
+geriatrics,Geriatrics,老年医学,96,47,4,45,https://jikeyan.cn/journals/subject/geriatrics/,https://global.jikeyan.cn/en/journals/subject/geriatrics/
+biostatistics,Biostatistics,生物统计学,83,33,0,50,https://jikeyan.cn/journals/subject/biostatistics/,https://global.jikeyan.cn/en/journals/subject/biostatistics/
+hematology,Hematology,血液学,71,34,0,37,https://jikeyan.cn/journals/subject/hematology/,https://global.jikeyan.cn/en/journals/subject/hematology/
+emergency-medicine,Emergency Medicine,急诊医学,54,19,0,35,https://jikeyan.cn/journals/subject/emergency-medicine/,https://global.jikeyan.cn/en/journals/subject/emergency-medicine/
+immunology,Immunology,免疫学,36,30,1,5,https://jikeyan.cn/journals/subject/immunology/,https://global.jikeyan.cn/en/journals/subject/immunology/
+occupational-health,Occupational Health,职业卫生,24,10,0,14,https://jikeyan.cn/journals/subject/occupational-health/,https://global.jikeyan.cn/en/journals/subject/occupational-health/

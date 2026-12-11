@@ -1,0 +1,34 @@
+{
+  "name": "open-biomedical-oa-journals",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "source_snapshot_date": "2026-12-11",
+  "source_license": "CC-BY-4.0",
+  "counts": {
+    "journals": 7500,
+    "specialties": 41,
+    "subject_mentions": 16081,
+    "no_apc_journals": 1582,
+    "apc_journals": 3505,
+    "unknown_apc_journals": 2413
+  },
+  "files": {
+    "biomedical_oa_journals_7500.csv": {
+      "bytes": 3197274,
+      "sha256": "2e5a093a242537df7fed03c2493c39b52395ac7719d7ee577d771a18015a69bb"
+    },
+    "biomedical_oa_journals_7500.jsonl": {
+      "bytes": 5521037,
+      "sha256": "bd71bacb178ba8a7f1c98996ddf289c8df0721cd8ae76ddc1861e9ec3703820b"
+    },
+    "no_apc_biomedical_journals.csv": {
+      "bytes": 646384,
+      "sha256": "d53dff9ca10c49d580191374688bc980962e9580b9d6acbc849082f212eaa725"
+    },
+    "specialties_41.csv": {
+      "bytes": 6804,
+      "sha256": "cb9ab72e3a96322f1013f8e894e396e1b9b7e8c085fa2fab7baca82bc83fc1f9"
+    }
+  },
+  "notes": "Journal-level counts are unique titles. Specialty counts are subject assignments; a journal with several subjects is counted in each, so they sum to subject_mentions, not to 7,500."
+}

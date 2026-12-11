@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Open Biomedical OA Journals: 7,500 DOAJ and OpenAlex Biomedical Open-Access Journals"
+abstract: >-
+  A reproducible directory of 7,500 biomedical and clinical open-access journals
+  across 41 specialties, compiled from public DOAJ and OpenAlex metadata. Each
+  record includes title, ISSN/eISSN, publisher, country, languages, licence,
+  specialty slugs, APC status, OpenAlex identifier, publication volume, and
+  verified journal detail links. 1,582 journals are explicitly recorded as
+  charging no article processing charge. The dataset contains bibliographic
+  directory metadata only; it excludes commercial citation metrics, journal
+  rankings, full text, and patient information.
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-12"
+license: CC-BY-4.0
+repository-code: "https://github.com/871922384/open-biomedical-oa-journals"
+url: "https://jikeyan.cn/journals/"
+keywords:
+  - open access
+  - biomedical journals
+  - DOAJ
+  - OpenAlex
+  - clinical research
+  - APC
+  - no-APC
+  - dataset
+  - MCP
+authors:
+  - name: "JiYan Research"
+    website: "https://jikeyan.cn"
+references:
+  - type: generic
+    title: "Directory of open-access biomedical journals"
+    url: "https://global.jikeyan.cn/en/journals/"
+  - type: software
+    title: "jikeyan-research-mcp"
+    url: "https://github.com/871922384/jikeyan-research-mcp"

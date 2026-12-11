@@ -1,0 +1,21 @@
+{
+  "source_url": "https://jikeyan.cn/api/catalog/oa-journals.json",
+  "input_file": null,
+  "fetched_on": "2026-12-12",
+  "catalog_generated_at": "2026-12-11T20:05:40.177Z",
+  "catalog_harvested_at": "2026-12-11",
+  "record_count": 7500,
+  "fields": [
+    "slug",
+    "title",
+    "issn",
+    "eissn",
+    "publisher",
+    "country",
+    "languages",
+    "license",
+    "doaj_url",
+    "openalex_id",
+    "has_apc"
+  ]
+}
